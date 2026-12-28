@@ -1,0 +1,10 @@
+transaction_id,transaction_date,customer_email,product_sku,quantity,unit_price,discount_amount,currency,status,rejection_reason
+TXN-1021,2026-12-27,buyer21@example.com,SKU-CHAIR,0,49.99,0.0,USD,completed,Invalid Quantity
+TXN-1022,2026-12-27,buyer22@example.com,SKU-DESK,-1,189.0,0.0,USD,completed,Invalid Quantity
+TXN-1023,2026-12-27,buyer23@example.com,SKU-LAMP,2,-24.5,0.0,USD,completed,Negative Unit Price
+TXN-1024,2026-12-27,buyer24@example.com,SKU-MOUSE,1,15.99,25.0,USD,completed,Excessive Discount
+TXN-1025,2026-12-27,not-an-email,SKU-KEYBOARD,1,39.95,0.0,USD,completed,Invalid Email
+TXN-1026,not-a-date,buyer26@example.com,SKU-MONITOR,1,229.99,0.0,USD,completed,Invalid Date
+TXN-1027,2026-12-27,buyer27@example.com,SKU-CABLE,2,6.5,0.0,EUR,completed,Invalid Currency
+TXN-1028,2026-12-27,buyer28@example.com,SKU-STAND,1,34.0,0.0,USD,unknown,Invalid Status
+TXN-1032,2026-12-27,buyer32@example.com,,1,19.99,0.0,USD,completed,Missing Product SKU

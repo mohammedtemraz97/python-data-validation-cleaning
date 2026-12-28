@@ -1,0 +1,11 @@
+transaction_id,issue_type,issue_value
+TXN-1025,Invalid Email,not-an-email
+TXN-1032,Missing Product SKU,Missing
+TXN-1027,Invalid Currency,EUR
+TXN-1028,Invalid Status,unknown
+TXN-1021,Invalid Quantity,0
+TXN-1022,Invalid Quantity,-1
+TXN-1023,Negative Unit Price,-24.5
+TXN-1024,Excessive Discount,25.0
+TXN-1026,Invalid Date,not-a-date
+TXN-1001,Duplicate Transaction ID,TXN-1001

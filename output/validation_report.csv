@@ -1,0 +1,16 @@
+Validation Check,Issue Count
+Invalid Dates,1
+Invalid Emails,1
+Missing Product SKUs,1
+Invalid Currencies,1
+Invalid Statuses,1
+Invalid Quantities,2
+Negative Unit Prices,1
+Negative Discounts,0
+Excessive Discounts,1
+Duplicate Transaction ID Rows,1
+Exact Duplicate Rows,1
+Empty Text Values,0
+Whitespace Issues,0
+Missing Required Values,2
+Data Type Mismatches,0
